@@ -1,0 +1,50 @@
+name: Refresh real contribution artwork
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 2 * * *'
+  push:
+    paths:
+      - 'scripts/render_contributions.py'
+      - '.github/workflows/profile-art.yml'
+
+# The renderer fetches public data without an API token. Only the publishing job
+# receives repository write permission, provided by GitHub's built-in token.
+permissions: {}
+
+concurrency:
+  group: profile-art-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the default branch
+        # Official actions/checkout v4.4.0, verified against its GitHub tag.
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 1
+      - name: Render only real, public GitHub contribution data
+        env:
+          PROFILE_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/render_contributions.py --username "$PROFILE_USERNAME" --output-dir assets
+      - name: Commit generated artwork if its data changed
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- assets/contributions.svg assets/contributions-mobile.svg assets/contributions-static.svg assets/contributions-mobile-static.svg
+          if git diff --cached --quiet; then
+            echo "The contribution artwork is already current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh real contribution artwork'
+          git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"

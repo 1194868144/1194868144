@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Lucky Liu，Java 后端程序员。保持好奇，沉静生长。把复杂留给思考，把清晰交给代码。"><defs><radialGradient id="bg"><stop stop-color="#203D56"/><stop offset="1" stop-color="#0A1A2D"/></radialGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Lucky Liu，Java 后端程序员。我亦无他，唯手熟尔。Lucky Liu · Java 后端程序员"><defs><radialGradient id="bg"><stop stop-color="#203D56"/><stop offset="1" stop-color="#0A1A2D"/></radialGradient></defs>
 <rect width="1280" height="440" fill="url(#bg)"/>
 <g font-family="'Microsoft YaHei',sans-serif"><text x="64" y="63" font-family="Consolas,monospace" font-size="17" fill="#8CD8DC">LUCKY LIU / JAVA BACKEND</text>
-<text x="64" y="155" font-size="67" font-weight="700" fill="#EDF3FA">保持好奇，</text>
-<text x="64" y="243" font-size="67" font-weight="700" fill="#F0CD8D">沉静生长。</text>
-<text x="64" y="319" font-size="25" fill="#B5C8DB">把复杂留给思考，把清晰交给代码。</text></g>
+<text x="64" y="155" font-size="67" font-weight="700" fill="#EDF3FA">我亦无他，</text>
+<text x="64" y="243" font-size="67" font-weight="700" fill="#F0CD8D">唯手熟尔。</text>
+<text x="64" y="319" font-size="25" fill="#B5C8DB">Lucky Liu · Java 后端程序员</text></g>
 <g fill="none" stroke="#45657B"><circle cx="1000" cy="213" r="128"/><circle cx="1000" cy="213" r="161.28"/></g>
 <g font-family="Consolas,monospace" font-size="93" fill="#8CD8DC"><text x="892" y="245">{</text><text x="1054" y="245">}</text></g>
 <path d="M959 239L991 211L1008 224L1042 182" fill="none" stroke="#F0CD8D" stroke-width="3"/>
 <g transform="translate(1000 213)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/><circle cx="161.28" cy="0" r="4" fill="#F0CD8D"/></g></g>
 <path d="M64 387H1216" stroke="#34475D"/>
-<g font-family="Consolas,monospace" font-size="14" fill="#B5C8DB"><text x="64" y="420">@1194868144</text><text text-anchor="end" x="1216" y="420">THINK. BUILD. REFINE.</text></g></svg>
+<g font-family="Consolas,monospace" font-size="14" fill="#B5C8DB"><text x="64" y="420">@1194868144</text><text text-anchor="end" x="1216" y="420">JAVA / BACKEND / GITHUB</text></g></svg>
