@@ -1,1 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="208" viewBox="0 0 1280 208" role="img" aria-labelledby="title desc"><title id="title">主页实验：1194868144</title><desc id="desc">README、原创 SVG 与贡献动效。</desc><rect x="1" y="1" width="1278" height="206" rx="12" fill="#0A1A2D" stroke="#344E66"/><circle cx="86" cy="104" r="46" fill="#10243A"/><g transform="translate(56 72) scale(0.95)" fill="none" stroke="#C3B7EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="11"/><ellipse cx="32" cy="32" rx="30" ry="16" transform="rotate(-30 32 32)"/><circle cx="52" cy="11" r="4" fill="#C3B7EB"/></g><text x="163" y="69" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="31" fill="#EDF3FA" font-weight="700" >主页实验</text><text x="163" y="111" font-family="Consolas,'DejaVu Sans Mono','Microsoft YaHei',monospace" font-size="25" fill="#C3B7EB" font-weight="400" >1194868144</text><text x="163" y="155" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="23" fill="#B5C8DB" font-weight="400" >README、原创 SVG 与贡献动效。</text><text x="1214" y="70" font-family="Consolas,'DejaVu Sans Mono','Microsoft YaHei',monospace" font-size="18" fill="#C3B7EB" font-weight="400" text-anchor="end">PROFILE LAB</text><text x="1214" y="153" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="24" fill="#EDF3FA" font-weight="400" text-anchor="end">查看仓库 ↗</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="172" viewBox="0 0 1280 172" role="img" aria-labelledby="title desc">
+<title id="title">主页实验：1194868144</title>
+<desc id="desc">粒子星座 × 玻璃拟态 SVG 与每日真实 GitHub 活跃度渲染。</desc>
+<defs>
+  <linearGradient id="workbench-profile-d-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#050B16"/>
+    <stop offset="52%" stop-color="#0B172B"/>
+    <stop offset="100%" stop-color="#0D1E38"/>
+  </linearGradient>
+  <radialGradient id="workbench-profile-d-orb1" cx="0.18" cy="0.22" r="0.52">
+    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+    <stop offset="60%" stop-color="#2563EB" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#050B16" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="workbench-profile-d-orb2" cx="0.84" cy="0.72" r="0.50">
+    <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.30"/>
+    <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#050B16" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="workbench-profile-d-orb3" cx="0.78" cy="0.18" r="0.36">
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#050B16" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="workbench-profile-d-glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    <stop offset="45%" stop-color="#93C5FD" stop-opacity="0.07"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+  </linearGradient>
+  <linearGradient id="workbench-profile-d-stroke" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.58"/>
+    <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.45"/>
+  </linearGradient>
+  <linearGradient id="workbench-profile-d-sheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#E0F2FE" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="workbench-profile-d-blur" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="22"/>
+  </filter>
+  <filter id="workbench-profile-d-glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<style>text{font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}</style>
+<rect width="1280" height="172" rx="20" fill="url(#workbench-profile-d-bg)"/>
+<rect width="1280" height="172" rx="20" fill="url(#workbench-profile-d-orb1)"/>
+<rect width="1280" height="172" rx="20" fill="url(#workbench-profile-d-orb2)"/>
+<g class="particles">
+<line x1="292.1" y1="136.4" x2="197.3" y2="75.7" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="292.1" y1="136.4" x2="207.1" y2="72.6" stroke="#7DD3FC" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="1023.9" y1="59.1" x2="1043.7" y2="81.8" stroke="#7DD3FC" stroke-opacity="0.19" stroke-width="1"/>
+<line x1="1023.9" y1="59.1" x2="1013.9" y2="40.7" stroke="#7DD3FC" stroke-opacity="0.21" stroke-width="1"/>
+<line x1="1023.9" y1="59.1" x2="1164.7" y2="48.2" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="1023.9" y1="59.1" x2="994.8" y2="82.4" stroke="#7DD3FC" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="87.7" y1="60.7" x2="143.8" y2="132.7" stroke="#7DD3FC" stroke-opacity="0.09" stroke-width="1"/>
+<line x1="87.7" y1="60.7" x2="197.3" y2="75.7" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="87.7" y1="60.7" x2="207.1" y2="72.6" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="1043.7" y1="81.8" x2="1013.9" y2="40.7" stroke="#7DD3FC" stroke-opacity="0.16" stroke-width="1"/>
+<line x1="1043.7" y1="81.8" x2="1164.7" y2="48.2" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="1043.7" y1="81.8" x2="994.8" y2="82.4" stroke="#7DD3FC" stroke-opacity="0.16" stroke-width="1"/>
+<line x1="749.4" y1="143.5" x2="808.4" y2="88.2" stroke="#7DD3FC" stroke-opacity="0.11" stroke-width="1"/>
+<line x1="749.4" y1="143.5" x2="792.9" y2="86.9" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+<line x1="1013.9" y1="40.7" x2="994.8" y2="82.4" stroke="#7DD3FC" stroke-opacity="0.17" stroke-width="1"/>
+<line x1="1237.6" y1="73.9" x2="1164.7" y2="48.2" stroke="#7DD3FC" stroke-opacity="0.12" stroke-width="1"/>
+<line x1="808.4" y1="88.2" x2="792.9" y2="86.9" stroke="#7DD3FC" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="143.8" y1="132.7" x2="197.3" y2="75.7" stroke="#7DD3FC" stroke-opacity="0.11" stroke-width="1"/>
+<line x1="143.8" y1="132.7" x2="207.1" y2="72.6" stroke="#7DD3FC" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="197.3" y1="75.7" x2="207.1" y2="72.6" stroke="#7DD3FC" stroke-opacity="0.22" stroke-width="1"/>
+<circle cx="292.1" cy="136.4" r="2.2" fill="#67E8F9" opacity="0.72"/>
+<circle cx="1023.9" cy="59.1" r="1.8" fill="#5EEAD4" opacity="0.72"/>
+<circle cx="87.7" cy="60.7" r="3.2" fill="#C4B5FD" opacity="0.72"/>
+<circle cx="1043.7" cy="81.8" r="2.2" fill="#E0F2FE" opacity="0.72"/>
+<circle cx="749.4" cy="143.5" r="2.2" fill="#67E8F9" opacity="0.72"/>
+<circle cx="1013.9" cy="40.7" r="3.2" fill="#C4B5FD" opacity="0.72"/>
+<circle cx="1237.6" cy="73.9" r="1.4" fill="#5EEAD4" opacity="0.72"/>
+<circle cx="808.4" cy="88.2" r="1.8" fill="#FCD34D" opacity="0.72"/>
+<circle cx="1164.7" cy="48.2" r="3.2" fill="#C4B5FD" opacity="0.72"/>
+<circle cx="994.8" cy="82.4" r="2.2" fill="#C4B5FD" opacity="0.72"/>
+<circle cx="792.9" cy="86.9" r="1.4" fill="#5EEAD4" opacity="0.72"/>
+<circle cx="143.8" cy="132.7" r="1.4" fill="#5EEAD4" opacity="0.72"/>
+<circle cx="197.3" cy="75.7" r="1.4" fill="#FCD34D" opacity="0.72"/>
+<circle cx="207.1" cy="72.6" r="1.8" fill="#5EEAD4" opacity="0.72"/>
+</g>
+<rect x="12" y="12" width="1256" height="148" rx="16" fill="url(#workbench-profile-d-glass)" stroke="url(#workbench-profile-d-stroke)" stroke-width="1.2"/>
+<rect x="34" y="34" width="104" height="104" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#C4B5FD" stroke-opacity="0.5"/>
+<circle cx="86" cy="86" r="16" fill="#C4B5FD" fill-opacity="0.24" stroke="#C4B5FD" stroke-width="2"/>
+<circle cx="86" cy="86" r="5" fill="#C4B5FD"/>
+<text x="164" y="64" font-size="27" font-weight="700" fill="#F1F6FC">主页实验 · <tspan class="mono" fill="#C4B5FD">1194868144</tspan></text>
+<text x="164" y="108" font-size="20" fill="#B7CBE0">粒子星座 × 玻璃拟态 SVG 与每日真实 GitHub 活跃度渲染。</text>
+<rect x="1032" y="36" width="204" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.07" stroke="#C4B5FD" stroke-opacity="0.45"/>
+<text x="1134" y="57" class="mono" font-size="13" fill="#C4B5FD" text-anchor="middle">GLASS PROFILE</text>
+<text x="1234" y="124" font-size="20" fill="#F1F6FC" text-anchor="end">查看仓库 ↗</text>
+</svg>

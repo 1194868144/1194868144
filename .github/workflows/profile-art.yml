@@ -39,7 +39,7 @@ jobs:
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          git add -- assets/contributions.svg assets/contributions-mobile.svg assets/contributions-static.svg assets/contributions-mobile-static.svg
+          git add -- assets/contributions.svg assets/contributions-mobile.svg assets/contributions-static.svg assets/contributions-mobile-static.svg assets/activity-pulse.svg assets/activity-pulse-mobile.svg assets/activity-pulse-static.svg assets/activity-pulse-mobile-static.svg
           if git diff --cached --quiet; then
             echo "The contribution artwork is already current."
             exit 0

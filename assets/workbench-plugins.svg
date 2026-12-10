@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="172" viewBox="0 0 1280 172" role="img" aria-labelledby="title desc">
+<title id="title">插件生态：awesome-dsh-plugin</title>
+<desc id="desc">DeepSeek Harness 插件精选清单与生态扩展合集。</desc>
+<defs>
+  <linearGradient id="workbench-plugins-d-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#050B16"/>
+    <stop offset="52%" stop-color="#0B172B"/>
+    <stop offset="100%" stop-color="#0D1E38"/>
+  </linearGradient>
+  <radialGradient id="workbench-plugins-d-orb1" cx="0.18" cy="0.22" r="0.52">
+    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+    <stop offset="60%" stop-color="#2563EB" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#050B16" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="workbench-plugins-d-orb2" cx="0.84" cy="0.72" r="0.50">
+    <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.30"/>
+    <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#050B16" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="workbench-plugins-d-orb3" cx="0.78" cy="0.18" r="0.36">
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#050B16" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="workbench-plugins-d-glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    <stop offset="45%" stop-color="#93C5FD" stop-opacity="0.07"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+  </linearGradient>
+  <linearGradient id="workbench-plugins-d-stroke" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.58"/>
+    <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.45"/>
+  </linearGradient>
+  <linearGradient id="workbench-plugins-d-sheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#E0F2FE" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="workbench-plugins-d-blur" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="22"/>
+  </filter>
+  <filter id="workbench-plugins-d-glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<style>text{font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}</style>
+<rect width="1280" height="172" rx="20" fill="url(#workbench-plugins-d-bg)"/>
+<rect width="1280" height="172" rx="20" fill="url(#workbench-plugins-d-orb1)"/>
+<rect width="1280" height="172" rx="20" fill="url(#workbench-plugins-d-orb2)"/>
+<g class="particles">
+<line x1="621.7" y1="112.2" x2="511.1" y2="71.0" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="621.7" y1="112.2" x2="572.3" y2="75.7" stroke="#7DD3FC" stroke-opacity="0.14" stroke-width="1"/>
+<line x1="621.7" y1="112.2" x2="571.3" y2="64.0" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+<line x1="621.7" y1="112.2" x2="763.1" y2="89.7" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="887.7" y1="83.5" x2="815.2" y2="77.7" stroke="#7DD3FC" stroke-opacity="0.12" stroke-width="1"/>
+<line x1="887.7" y1="83.5" x2="957.4" y2="71.9" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+<line x1="887.7" y1="83.5" x2="899.6" y2="105.3" stroke="#7DD3FC" stroke-opacity="0.20" stroke-width="1"/>
+<line x1="887.7" y1="83.5" x2="763.1" y2="89.7" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="338.8" y1="130.4" x2="259.9" y2="69.5" stroke="#7DD3FC" stroke-opacity="0.08" stroke-width="1"/>
+<line x1="338.8" y1="130.4" x2="244.1" y2="42.4" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="511.1" y1="71.0" x2="572.3" y2="75.7" stroke="#7DD3FC" stroke-opacity="0.14" stroke-width="1"/>
+<line x1="511.1" y1="71.0" x2="571.3" y2="64.0" stroke="#7DD3FC" stroke-opacity="0.14" stroke-width="1"/>
+<line x1="815.2" y1="77.7" x2="957.4" y2="71.9" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="815.2" y1="77.7" x2="899.6" y2="105.3" stroke="#7DD3FC" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="815.2" y1="77.7" x2="763.1" y2="89.7" stroke="#7DD3FC" stroke-opacity="0.15" stroke-width="1"/>
+<line x1="259.9" y1="69.5" x2="244.1" y2="42.4" stroke="#7DD3FC" stroke-opacity="0.19" stroke-width="1"/>
+<line x1="259.9" y1="69.5" x2="160.4" y2="111.4" stroke="#7DD3FC" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="244.1" y1="42.4" x2="160.4" y2="111.4" stroke="#7DD3FC" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="1078.0" y1="59.7" x2="957.4" y2="71.9" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="957.4" y1="71.9" x2="899.6" y2="105.3" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+<line x1="899.6" y1="105.3" x2="763.1" y2="89.7" stroke="#7DD3FC" stroke-opacity="0.06" stroke-width="1"/>
+<line x1="572.3" y1="75.7" x2="571.3" y2="64.0" stroke="#7DD3FC" stroke-opacity="0.22" stroke-width="1"/>
+<circle cx="621.7" cy="112.2" r="2.2" fill="#E0F2FE" opacity="0.72"/>
+<circle cx="887.7" cy="83.5" r="2.7" fill="#E0F2FE" opacity="0.72"/>
+<circle cx="338.8" cy="130.4" r="1.4" fill="#C4B5FD" opacity="0.72"/>
+<circle cx="511.1" cy="71.0" r="1.8" fill="#FCD34D" opacity="0.72"/>
+<circle cx="815.2" cy="77.7" r="1.8" fill="#5EEAD4" opacity="0.72"/>
+<circle cx="259.9" cy="69.5" r="2.2" fill="#E0F2FE" opacity="0.72"/>
+<circle cx="244.1" cy="42.4" r="1.8" fill="#5EEAD4" opacity="0.72"/>
+<circle cx="1078.0" cy="59.7" r="1.8" fill="#FCD34D" opacity="0.72"/>
+<circle cx="957.4" cy="71.9" r="2.2" fill="#E0F2FE" opacity="0.72"/>
+<circle cx="899.6" cy="105.3" r="3.2" fill="#E0F2FE" opacity="0.72"/>
+<circle cx="572.3" cy="75.7" r="2.2" fill="#5EEAD4" opacity="0.72"/>
+<circle cx="571.3" cy="64.0" r="1.8" fill="#67E8F9" opacity="0.72"/>
+<circle cx="763.1" cy="89.7" r="1.4" fill="#67E8F9" opacity="0.72"/>
+<circle cx="160.4" cy="111.4" r="1.8" fill="#E0F2FE" opacity="0.72"/>
+</g>
+<rect x="12" y="12" width="1256" height="148" rx="16" fill="url(#workbench-plugins-d-glass)" stroke="url(#workbench-plugins-d-stroke)" stroke-width="1.2"/>
+<rect x="34" y="34" width="104" height="104" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#5EEAD4" stroke-opacity="0.5"/>
+<circle cx="86" cy="86" r="16" fill="#5EEAD4" fill-opacity="0.24" stroke="#5EEAD4" stroke-width="2"/>
+<circle cx="86" cy="86" r="5" fill="#5EEAD4"/>
+<text x="164" y="64" font-size="27" font-weight="700" fill="#F1F6FC">插件生态 · <tspan class="mono" fill="#5EEAD4">awesome-dsh-plugin</tspan></text>
+<text x="164" y="108" font-size="20" fill="#B7CBE0">DeepSeek Harness 插件精选清单与生态扩展合集。</text>
+<rect x="1032" y="36" width="204" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.07" stroke="#5EEAD4" stroke-opacity="0.45"/>
+<text x="1134" y="57" class="mono" font-size="13" fill="#5EEAD4" text-anchor="middle">PLUGIN LIST</text>
+<text x="1234" y="124" font-size="20" fill="#F1F6FC" text-anchor="end">查看仓库 ↗</text>
+</svg>

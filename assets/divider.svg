@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="20" viewBox="0 0 1280 20" role="img" aria-label=""><defs><linearGradient id="d"><stop stop-color="#7ABACB" stop-opacity=".08"/><stop offset=".5" stop-color="#C29D62" stop-opacity=".8"/><stop offset="1" stop-color="#7ABACB" stop-opacity=".08"/></linearGradient></defs><path d="M0 10H1280" stroke="url(#d)"/><path d="M634 10l6-4 6 4-6 4Z" fill="#C29D62"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="24" viewBox="0 0 1280 24" role="img" aria-labelledby="title desc">
+<title id="title">分割线</title>
+<desc id="desc">发光玻璃分割线</desc>
+<defs><linearGradient id="dl"><stop stop-color="#38BDF8" stop-opacity="0"/><stop offset="0.5" stop-color="#67E8F9" stop-opacity="0.85"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></linearGradient></defs><path d="M0 12 H1280" stroke="url(#dl)" stroke-width="1.5"/><path d="M632 12 L640 5 L648 12 L640 19 Z" fill="#FCD34D"/>
+</svg>

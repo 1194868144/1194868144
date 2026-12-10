@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucky Liu (@1194868144) · 粒子玻璃空间</title>
+  <style>
+    :root {
+      --bg: #050b16;
+      --glass-bg: rgba(15, 28, 50, 0.46);
+      --glass-border: rgba(186, 230, 253, 0.24);
+      --glass-highlight: rgba(255, 255, 255, 0.35);
+      --text: #f1f6fc;
+      --muted: #b7cbe0;
+      --cyan: #67e8f9;
+      --gold: #fcd34d;
+      --violet: #c4b5fd;
+      --blur: 20px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 15% 20%, rgba(14, 165, 233, 0.25), transparent 45%),
+                  radial-gradient(circle at 85% 75%, rgba(139, 92, 246, 0.22), transparent 48%),
+                  var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      overflow-x: hidden;
+    }
+
+    #particleCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .glass {
+      background: var(--glass-bg);
+      backdrop-filter: blur(var(--blur)) saturate(160%);
+      -webkit-backdrop-filter: blur(var(--blur)) saturate(160%);
+      border: 1px solid var(--glass-border);
+      border-top-color: var(--glass-highlight);
+      border-radius: 22px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.38);
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .glass:hover {
+      border-color: rgba(103, 232, 249, 0.45);
+    }
+
+    .hero {
+      padding: 34px 36px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      color: var(--cyan);
+      font-size: 13px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.15;
+    }
+
+    h1 span { color: var(--gold); }
+
+    .subtitle {
+      margin: 12px 0 18px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.06);
+      font-size: 12px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      color: var(--text);
+    }
+
+    .hud-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 220px;
+      padding: 16px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .hud-controls label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .stat-card {
+      padding: 20px 22px;
+    }
+
+    .stat-label {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .stat-val {
+      margin-top: 8px;
+      font-size: 32px;
+      font-weight: 800;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      color: var(--cyan);
+    }
+
+    .repos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .repo-card {
+      padding: 22px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .repo-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .repo-name {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--cyan);
+    }
+
+    .repo-desc {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .repo-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--gold);
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    .section-title {
+      margin: 6px 0 0;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .back-link {
+      color: var(--cyan);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .events-list {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .event-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .event-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .event-row strong { color: var(--text); }
+  </style>
+</head>
+<body>
+  <canvas id="particleCanvas"></canvas>
+
+  <main class="wrap">
+    <section class="glass hero">
+      <div>
+        <div class="eyebrow">LUCKY LIU · @1194868144</div>
+        <h1>我亦无他，<span>唯手熟尔。</span></h1>
+        <p class="subtitle">Java 后端工程师 · 构建高并发服务、AI 工具与沉浸式浏览器扩展。移动或点击鼠标可与粒子星网交互。</p>
+        <div class="pills">
+          <span class="pill">JAVA BACKEND</span>
+          <span class="pill">CHROME MV3</span>
+          <span class="pill">AI TOOLING</span>
+          <span class="pill">GLASSMORPHISM</span>
+        </div>
+      </div>
+
+      <div class="hud-controls">
+        <strong style="color: var(--text); font-size: 13px;">交互粒子控制器</strong>
+        <label>粒子数量 <input id="ctrlCount" type="range" min="30" max="150" value="80"></label>
+        <label>毛玻璃模糊 <input id="ctrlBlur" type="range" min="4" max="32" value="20"></label>
+        <a class="back-link" href="https://github.com/1194868144" target="_blank" rel="noopener">返回 GitHub 主页 ↗</a>
+      </div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="glass stat-card">
+        <div class="stat-label">公开仓库</div>
+        <div class="stat-val" id="statRepos">--</div>
+      </div>
+      <div class="glass stat-card">
+        <div class="stat-label">累计 Stars</div>
+        <div class="stat-val" id="statStars" style="color: var(--gold);">--</div>
+      </div>
+      <div class="glass stat-card">
+        <div class="stat-label">Followers</div>
+        <div class="stat-val" id="statFollowers" style="color: var(--violet);">--</div>
+      </div>
+      <div class="glass stat-card">
+        <div class="stat-label">近期公开事件</div>
+        <div class="stat-val" id="statEvents">--</div>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <span>我的工作台（实时同步 GitHub）</span>
+      <a class="back-link" href="https://github.com/1194868144?tab=repositories" target="_blank" rel="noopener">全部仓库 ↗</a>
+    </div>
+    <section class="repos-grid" id="reposGrid">
+      <a class="glass repo-card" href="https://github.com/1194868144/swift-translate" target="_blank" rel="noopener">
+        <div>
+          <div class="repo-name">swift-translate</div>
+          <p class="repo-desc">高并发 SSE 流式双语翻译 &amp; 语境划词取义 Chrome MV3 插件。</p>
+        </div>
+        <div class="repo-meta"><span>JavaScript</span><span>Chrome MV3</span></div>
+      </a>
+    </section>
+
+    <div class="section-title">
+      <span>最近 GitHub 活跃轨迹</span>
+    </div>
+    <section class="glass events-list" id="eventsList">
+      <div class="event-row">正在读取公开活跃记录…</div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const canvas = document.getElementById('particleCanvas');
+      const ctx = canvas.getContext('2d');
+      let width = canvas.width = window.innerWidth;
+      let height = canvas.height = window.innerHeight;
+
+      const mouse = { x: null, y: null, radius: 155 };
+      let targetCount = 80;
+      const palette = ['#67e8f9', '#5eead4', '#c4b5fd', '#fcd34d'];
+      const particles = [];
+
+      function createParticle(x, y, burst = false) {
+        const speed = burst ? (Math.random() * 2.8 + 1.2) : (Math.random() * 0.55 + 0.15);
+        const angle = Math.random() * Math.PI * 2;
+        return {
+          x: x ?? Math.random() * width,
+          y: y ?? Math.random() * height,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          r: Math.random() * 2.2 + 1.1,
+          color: palette[Math.floor(Math.random() * palette.length)],
+          burst
+        };
+      }
+
+      function syncCount() {
+        while (particles.length < targetCount) particles.push(createParticle());
+        if (particles.length > targetCount + 25) particles.splice(0, particles.length - targetCount);
+      }
+
+      window.addEventListener('resize', () => {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      });
+
+      window.addEventListener('mousemove', e => {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+      });
+
+      window.addEventListener('mouseleave', () => {
+        mouse.x = null;
+        mouse.y = null;
+      });
+
+      window.addEventListener('click', e => {
+        for (let i = 0; i < 8; i += 1) {
+          particles.push(createParticle(e.clientX, e.clientY, true));
+        }
+      });
+
+      document.getElementById('ctrlCount').addEventListener('input', e => {
+        targetCount = Number(e.target.value);
+        syncCount();
+      });
+      document.getElementById('ctrlBlur').addEventListener('input', e => {
+        document.documentElement.style.setProperty('--blur', `${e.target.value}px`);
+      });
+
+      syncCount();
+
+      function tick() {
+        ctx.clearRect(0, 0, width, height);
+        for (let i = particles.length - 1; i >= 0; i -= 1) {
+          const p = particles[i];
+          if (p.burst) {
+            p.vx *= 0.96;
+            p.vy *= 0.96;
+            if (Math.hypot(p.vx, p.vy) < 0.25 && particles.length > targetCount) {
+              particles.splice(i, 1);
+              continue;
+            }
+          }
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > width) p.vx *= -1;
+          if (p.y < 0 || p.y > height) p.vy *= -1;
+
+          if (mouse.x !== null) {
+            const dx = mouse.x - p.x;
+            const dy = mouse.y - p.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < mouse.radius && dist > 1) {
+              p.x += dx * 0.014;
+              p.y += dy * 0.014;
+              ctx.beginPath();
+              ctx.strokeStyle = `rgba(103, 232, 249, ${(1 - dist / mouse.radius) * 0.45})`;
+              ctx.lineWidth = 1;
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(mouse.x, mouse.y);
+              ctx.stroke();
+            }
+          }
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = p.color;
+          ctx.fill();
+
+          for (let j = i - 1; j >= 0; j -= 1) {
+            const q = particles[j];
+            const dist = Math.hypot(p.x - q.x, p.y - q.y);
+            if (dist < 120) {
+              ctx.beginPath();
+              ctx.strokeStyle = `rgba(147, 197, 253, ${(1 - dist / 120) * 0.22})`;
+              ctx.lineWidth = 0.8;
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(q.x, q.y);
+              ctx.stroke();
+            }
+          }
+        }
+        requestAnimationFrame(tick);
+      }
+      tick();
+
+      // Hydrate live GitHub data
+      const USER = '1194868144';
+      Promise.all([
+        fetch(`https://api.github.com/users/${USER}`).then(r => r.json()),
+        fetch(`https://api.github.com/users/${USER}/repos?sort=updated&per_page=8`).then(r => r.json()),
+        fetch(`https://api.github.com/users/${USER}/events/public?per_page=8`).then(r => r.json())
+      ]).then(([user, repos, events]) => {
+        if (user && typeof user.public_repos === 'number') {
+          document.getElementById('statRepos').textContent = user.public_repos;
+          document.getElementById('statFollowers').textContent = user.followers ?? 0;
+        }
+        if (Array.isArray(repos)) {
+          const stars = repos.reduce((sum, r) => sum + (r.stargazers_count || 0), 0);
+          document.getElementById('statStars').textContent = stars;
+          const grid = document.getElementById('reposGrid');
+          grid.innerHTML = '';
+          for (const repo of repos.slice(0, 6)) {
+            const a = document.createElement('a');
+            a.className = 'glass repo-card';
+            a.href = repo.html_url;
+            a.target = '_blank';
+            a.rel = 'noopener';
+            a.innerHTML = `
+              <div>
+                <div class="repo-name">${repo.name}</div>
+                <p class="repo-desc">${repo.description || '暂无简介'}</p>
+              </div>
+              <div class="repo-meta">
+                <span>${repo.language || 'Markdown'}</span>
+                <span>★ ${repo.stargazers_count || 0}</span>
+              </div>
+            `;
+            grid.appendChild(a);
+          }
+        }
+        if (Array.isArray(events)) {
+          document.getElementById('statEvents').textContent = events.length;
+          const list = document.getElementById('eventsList');
+          list.innerHTML = '';
+          for (const ev of events.slice(0, 6)) {
+            const row = document.createElement('div');
+            row.className = 'event-row';
+            const when = (ev.created_at || '').slice(0, 10);
+            row.innerHTML = `<span><strong>${ev.type.replace('Event', '')}</strong> · ${ev.repo?.name || ''}</span><span>${when}</span>`;
+            list.appendChild(row);
+          }
+        }
+      }).catch(() => {});
+    })();
+  </script>
+</body>
+</html>

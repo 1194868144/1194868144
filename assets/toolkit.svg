@@ -1,1 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="206" viewBox="0 0 1280 206" role="img" aria-labelledby="title desc"><title id="title">技术与工具：Java、Git、GitHub</title><desc id="desc">技术与工具：Java、Git、GitHub</desc><rect width="1280" height="206" rx="12" fill="#10243A"/><g transform="translate(37 67) scale(1.04)" fill="none" stroke="#F0CD8D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 31h36v13c0 10-36 10-36 0Z"/><path d="M50 33h5c12 0 8 16-5 14M9 58h48M24 23c-12-8 13-9 2-18M39 25c-12-8 13-9 2-18"/></g><text x="137" y="92" font-family="Consolas,'DejaVu Sans Mono','Microsoft YaHei',monospace" font-size="31" fill="#F0CD8D" font-weight="700" >JAVA</text><text x="137" y="137" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="25" fill="#B5C8DB" font-weight="400" >后端开发</text><path d="M425 36V170" stroke="#344E66"/><g transform="translate(463 67) scale(1.04)" fill="none" stroke="#8CD8DC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="44" height="44" rx="5" transform="rotate(45 32 32)"/><path d="M23 18v29M23 27c0 13 20 3 20 16"/><circle cx="23" cy="18" r="4" fill="#8CD8DC"/><circle cx="23" cy="47" r="4" fill="#8CD8DC"/><circle cx="43" cy="43" r="4" fill="#8CD8DC"/></g><text x="563" y="92" font-family="Consolas,'DejaVu Sans Mono','Microsoft YaHei',monospace" font-size="31" fill="#8CD8DC" font-weight="700" >GIT</text><text x="563" y="137" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="25" fill="#B5C8DB" font-weight="400" >版本管理</text><path d="M851 36V170" stroke="#344E66"/><g transform="translate(889 67) scale(1.04)" fill="none" stroke="#C3B7EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="8" width="40" height="48" rx="4"/><path d="M20 8v48M12 47h40M29 22l-5 6 5 6M42 22l5 6-5 6"/></g><text x="989" y="92" font-family="Consolas,'DejaVu Sans Mono','Microsoft YaHei',monospace" font-size="31" fill="#C3B7EB" font-weight="700" >GITHUB</text><text x="989" y="137" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="25" fill="#B5C8DB" font-weight="400" >代码与记录</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="184" viewBox="0 0 1280 184" role="img" aria-labelledby="title desc">
+<title id="title">技术栈玻璃矩阵</title>
+<desc id="desc">Java、AI/MV3、Python、Git/CI。</desc>
+<defs>
+  <linearGradient id="tkd-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#050B16"/>
+    <stop offset="52%" stop-color="#0B172B"/>
+    <stop offset="100%" stop-color="#0D1E38"/>
+  </linearGradient>
+  <radialGradient id="tkd-orb1" cx="0.18" cy="0.22" r="0.52">
+    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+    <stop offset="60%" stop-color="#2563EB" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#050B16" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="tkd-orb2" cx="0.84" cy="0.72" r="0.50">
+    <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.30"/>
+    <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#050B16" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="tkd-orb3" cx="0.78" cy="0.18" r="0.36">
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#050B16" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="tkd-glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    <stop offset="45%" stop-color="#93C5FD" stop-opacity="0.07"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+  </linearGradient>
+  <linearGradient id="tkd-stroke" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.58"/>
+    <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.45"/>
+  </linearGradient>
+  <linearGradient id="tkd-sheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#E0F2FE" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="tkd-blur" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="22"/>
+  </filter>
+  <filter id="tkd-glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<style>text{font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}</style>
+<rect width="1280" height="184" rx="20" fill="url(#tkd-bg)"/>
+<rect width="1280" height="184" rx="20" fill="url(#tkd-orb1)"/>
+<rect width="1280" height="184" rx="20" fill="url(#tkd-orb2)"/>
+<rect x="22" y="20" width="286" height="144" rx="16" fill="url(#tkd-glass)" stroke="url(#tkd-stroke)" stroke-width="1.2"/>
+<circle cx="50" cy="54" r="6" fill="#FCD34D"/>
+<text x="68" y="61" class="mono" font-size="22" font-weight="700" fill="#FCD34D">JAVA</text>
+<text x="50" y="112" font-size="20" fill="#F1F6FC">后端与高并发</text>
+<path d="M46 140 H284" stroke="#FCD34D" stroke-opacity="0.35" stroke-width="2"/>
+<rect x="338" y="20" width="286" height="144" rx="16" fill="url(#tkd-glass)" stroke="url(#tkd-stroke)" stroke-width="1.2"/>
+<circle cx="366" cy="54" r="6" fill="#67E8F9"/>
+<text x="384" y="61" class="mono" font-size="22" font-weight="700" fill="#67E8F9">AI / MV3</text>
+<text x="366" y="112" font-size="20" fill="#F1F6FC">浏览器扩展与智能体</text>
+<path d="M362 140 H600" stroke="#67E8F9" stroke-opacity="0.35" stroke-width="2"/>
+<rect x="654" y="20" width="286" height="144" rx="16" fill="url(#tkd-glass)" stroke="url(#tkd-stroke)" stroke-width="1.2"/>
+<circle cx="682" cy="54" r="6" fill="#5EEAD4"/>
+<text x="700" y="61" class="mono" font-size="22" font-weight="700" fill="#5EEAD4">PYTHON</text>
+<text x="682" y="112" font-size="20" fill="#F1F6FC">自动化与数据渲染</text>
+<path d="M678 140 H916" stroke="#5EEAD4" stroke-opacity="0.35" stroke-width="2"/>
+<rect x="970" y="20" width="286" height="144" rx="16" fill="url(#tkd-glass)" stroke="url(#tkd-stroke)" stroke-width="1.2"/>
+<circle cx="998" cy="54" r="6" fill="#C4B5FD"/>
+<text x="1016" y="61" class="mono" font-size="22" font-weight="700" fill="#C4B5FD">GIT / CI</text>
+<text x="998" y="112" font-size="20" fill="#F1F6FC">工程化与工作流</text>
+<path d="M994 140 H1232" stroke="#C4B5FD" stroke-opacity="0.35" stroke-width="2"/>
+</svg>
