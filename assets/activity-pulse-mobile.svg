@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560" role="img" aria-labelledby="title desc">
 <title id="title">1194868144 的 GitHub 真实活跃度概览</title>
-<desc id="desc">近一年 99 次贡献，最长连击 7 天，近 30 天 79 次。</desc>
+<desc id="desc">近一年 100 次贡献，最长连击 7 天，近 30 天 80 次。</desc>
 <defs><linearGradient id="apma-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#050B16"/><stop offset="55%" stop-color="#0B172B"/><stop offset="100%" stop-color="#0D1E38"/></linearGradient><radialGradient id="apma-o1" cx="0.16" cy="0.2" r="0.5"><stop stop-color="#38BDF8" stop-opacity="0.28"/><stop offset="1" stop-opacity="0"/></radialGradient><radialGradient id="apma-o2" cx="0.86" cy="0.78" r="0.5"><stop stop-color="#A78BFA" stop-opacity="0.24"/><stop offset="1" stop-opacity="0"/></radialGradient><linearGradient id="apma-gl" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity="0.14"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.03"/></linearGradient><linearGradient id="apma-st" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E0F2FE" stop-opacity="0.5"/><stop offset="1" stop-color="#C4B5FD" stop-opacity="0.38"/></linearGradient></defs>
 <style>text{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}</style>
 <rect width="720" height="560" rx="24" fill="url(#apma-bg)"/>
@@ -11,7 +11,7 @@
 <text x="38" y="82" font-size="28" fill="#F1F6FC" font-weight="700">我的活跃度仪表盘</text>
 <rect x="34" y="106" width="206" height="126" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FCD34D" stroke-opacity="0.38"/>
 <text x="50" y="134" font-size="16" fill="#B7CBE0" >年度贡献</text>
-<text x="50" y="178" font-size="30" fill="#FCD34D" class="mono" font-weight="700">99</text>
+<text x="50" y="178" font-size="30" fill="#FCD34D" class="mono" font-weight="700">100</text>
 <text x="50" y="212" font-size="15" fill="#B7CBE0" >27 个活跃日</text>
 <rect x="254" y="106" width="206" height="126" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#67E8F9" stroke-opacity="0.38"/>
 <text x="270" y="134" font-size="16" fill="#B7CBE0" >当前 / 最长连击</text>
@@ -19,7 +19,7 @@
 <text x="270" y="212" font-size="15" fill="#B7CBE0" >连续贡献天数</text>
 <rect x="474" y="106" width="206" height="126" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#C4B5FD" stroke-opacity="0.38"/>
 <text x="490" y="134" font-size="16" fill="#B7CBE0" >近 30 天</text>
-<text x="490" y="178" font-size="30" fill="#C4B5FD" class="mono" font-weight="700">79</text>
+<text x="490" y="178" font-size="30" fill="#C4B5FD" class="mono" font-weight="700">80</text>
 <text x="490" y="212" font-size="15" fill="#B7CBE0" >单日峰值 14 次</text>
 <rect x="38" y="286" width="644" height="196" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14"/>
 <text x="56" y="314" font-size="15" fill="#B7CBE0" class="mono">近 16 周活跃度脉冲（WEEKLY COMMIT PULSE）</text>
@@ -43,6 +43,6 @@
 <text x="528.75" y="470" font-size="12" fill="#B7CBE0" class="mono" text-anchor="middle">11/15</text>
 <rect x="555.8" y="452.0" width="21.0" height="0" rx="4" fill="#22D3EE" fill-opacity="0.86"><animate attributeName="y" from="452.0" to="437.8" dur="0.7s" begin="0.39s" fill="freeze"/><animate attributeName="height" from="0" to="14.2" dur="0.7s" begin="0.39s" fill="freeze"/><title>11/22: 7 contributions</title></rect>
 <rect x="593.2" y="452.0" width="21.0" height="0" rx="4" fill="#FCD34D" fill-opacity="0.86"><animate attributeName="y" from="452.0" to="332.0" dur="0.7s" begin="0.42s" fill="freeze"/><animate attributeName="height" from="0" to="120.0" dur="0.7s" begin="0.42s" fill="freeze"/><title>11/29: 59 contributions</title></rect>
-<rect x="630.8" y="452.0" width="21.0" height="0" rx="4" fill="#22D3EE" fill-opacity="0.86"><animate attributeName="y" from="452.0" to="425.6" dur="0.7s" begin="0.45s" fill="freeze"/><animate attributeName="height" from="0" to="26.4" dur="0.7s" begin="0.45s" fill="freeze"/><title>12/06: 13 contributions</title></rect>
+<rect x="630.8" y="452.0" width="21.0" height="0" rx="4" fill="#22D3EE" fill-opacity="0.86"><animate attributeName="y" from="452.0" to="423.5" dur="0.7s" begin="0.45s" fill="freeze"/><animate attributeName="height" from="0" to="28.5" dur="0.7s" begin="0.45s" fill="freeze"/><title>12/06: 14 contributions</title></rect>
 <text x="641.25" y="470" font-size="12" fill="#B7CBE0" class="mono" text-anchor="middle">12/06</text>
 </svg>
