@@ -332,6 +332,7 @@ def build_toolkit(mobile: bool) -> None:
 
 
 WORKBENCH = [
+    ("workbench-memory", "长期记忆", "obsidian-memory-mcp", "纯 TS 零模型 Obsidian 记忆 MCP（FTS5 + 防臃肿代谢），已适配 dshharness。", BLUE, "NEW · TS MCP"),
     ("workbench-translate", "浏览器插件", "swift-translate", "高并发 SSE 流式双语翻译 & 语境划词取义 Chrome MV3 扩展。", CYAN, "NEW · CHROME MV3"),
     ("workbench-learning", "开源学习", "dsh-learning-coach", "计划驱动的 AI 学习教练工具，内置科目验收与错题跟踪。", GOLD, "LEARNING COACH"),
     ("workbench-plugins", "插件生态", "awesome-dsh-plugin", "DeepSeek Harness 插件精选清单与生态扩展合集。", TEAL, "PLUGIN LIST"),

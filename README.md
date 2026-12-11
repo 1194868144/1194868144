@@ -35,6 +35,13 @@
 
 正在打磨与开源的项目：
 
+<a href="https://github.com/1194868144/obsidian-memory-mcp" title="查看 obsidian-memory-mcp 仓库" aria-label="查看 obsidian-memory-mcp 仓库">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/workbench-memory-mobile.svg">
+    <img src="assets/workbench-memory.svg" width="100%" alt="长期记忆 · obsidian-memory-mcp：纯 TS 零模型 Obsidian 记忆 MCP（FTS5 + 防臃肿代谢），已适配 dshharness。">
+  </picture>
+</a>
+
 <a href="https://github.com/1194868144/swift-translate" title="查看 swift-translate 仓库" aria-label="查看 swift-translate 仓库">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/workbench-translate-mobile.svg">
