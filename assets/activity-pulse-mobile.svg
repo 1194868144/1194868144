@@ -15,7 +15,7 @@
 <text x="50" y="212" font-size="15" fill="#B7CBE0" >35 个活跃日</text>
 <rect x="254" y="106" width="206" height="126" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#67E8F9" stroke-opacity="0.38"/>
 <text x="270" y="134" font-size="16" fill="#B7CBE0" >当前 / 最长连击</text>
-<text x="270" y="178" font-size="30" fill="#67E8F9" class="mono" font-weight="700">3 / 9d</text>
+<text x="270" y="178" font-size="30" fill="#67E8F9" class="mono" font-weight="700">0 / 9d</text>
 <text x="270" y="212" font-size="15" fill="#B7CBE0" >连续贡献天数</text>
 <rect x="474" y="106" width="206" height="126" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#C4B5FD" stroke-opacity="0.38"/>
 <text x="490" y="134" font-size="16" fill="#B7CBE0" >近 30 天</text>
